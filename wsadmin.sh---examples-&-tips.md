@@ -40,7 +40,6 @@ CTGKM2217I The next scheduled replication is due at 2021-01-05 13:21:03.0
 example 1: backup must be taken (see response message: CTGKM1305I)
 > /opt/IBM/WebSphere/AppServer/bin/wsadmin.sh -username myKLMAdmin -password myPassword -lang jython -c '"print AdminTask.tklmBackupIsNeeded()"'
 ```
-/opt/IBM/WebSphere/AppServer/bin/wsadmin.sh -username sklmadmin -password Test_1234a -lang jython -c '"print AdminTask.tklmBackupIsNeeded()"'
 WASX7209I: Connected to process "server1" on node SKLMNode using SOAP connector;  The type of process is: UnManagedProcess
 CTGKM0001I Command succeeded.
 CTGKM1305I Cryptographic objects were added or modified since the last backup, or no previous backups exist. Create a backup.
