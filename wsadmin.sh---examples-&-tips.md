@@ -53,7 +53,7 @@ WASX7209I: Connected to process "server1" on node SKLMNode using SOAP connector;
 CTGKM0001I Command succeeded.
 CTGKM1304I All keys and certificates have been backed up.
 ```
-**NOTE: the following actions / functions will evaluate the check to either true or false (CTGKM1305I  / CTGKM1304I)** 
+**NOTE: the following actions / functions will evaluate the check to either true or false (CTGKM1305I  / CTGKM1304I) after new objects have been added to GKLM** 
 * manual backup: false = CTGKM1304I  
 * manual triggered full replication: false = CTGKM1304I  
 * scheduled full replication: false = CTGKM1304I  
