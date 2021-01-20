@@ -24,6 +24,11 @@ Operating System Version = Linux:3.10.0-1127.el7.x86_64:amd64
 
 
 ## query replication status
+
+minimum RBAC assignment:
+* Group: klmGUICLIAccessGroup
+* Roles: klmView, suppressmonitor, klmBackup, ONESECURE (minimum one device group)
+
 >/opt/IBM/WebSphere/AppServer/bin/wsadmin.sh -username myKLMAdmin -password myPassword -lang jython -c '"print AdminTask.tklmReplicationStatus()"'
 
 ```
@@ -36,6 +41,10 @@ CTGKM2217I The next scheduled replication is due at 2021-01-05 13:21:03.0
 
 
 ## query if a backup must be taken
+
+minimum RBAC assignment:
+* Group: klmGUICLIAccessGroup
+* Roles: klmView, suppressmonitor, ONESECURE (one device group)
 
 example 1: backup must be taken (see response message: CTGKM1305I)
 > /opt/IBM/WebSphere/AppServer/bin/wsadmin.sh -username myKLMAdmin -password myPassword -lang jython -c '"print AdminTask.tklmBackupIsNeeded()"'
