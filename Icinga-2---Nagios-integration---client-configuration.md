@@ -86,6 +86,12 @@ command[check_klm_filesystems]=/usr/lib64/nagios/plugins/check_klm.sh -f
 command[check_klm_ports]=/usr/lib64/nagios/plugins/check_klm.sh -l
 ```
 
+**Modify the sudoers file**
+> visudo
+```
+nrpe    ALL= /usr/lib64/nagios/plugins/check_klm.sh, NOPASSWD: /usr/lib64/nagios/plugins/check_klm.sh
+```
+
 > systemctl restart nrpe
 
 **Verify that the NRPE plugin can execute the desired check_klm option on localhost**
