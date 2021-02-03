@@ -1,3 +1,5 @@
+The following steps describe exemplarily the installation and configuration of the check_klm.sh script for integration with Icinga or Nagios, based on the NRPE plugin. The steps below cover the client configuration. 
+
 ## Install the Nagios NRPE packages
 
 
